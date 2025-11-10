@@ -158,7 +158,7 @@ span{
 }
 
 .pannel3{
-    height: 25px;
+    height:0.1px;
     background-color: white;
     justify-content: space-evenly;
     
@@ -167,8 +167,7 @@ span{
 .pannel3_1{
     font-size: 37px;
     color: #84ce22ec;
-    font-weight: 500;
-    
+    font-weight: 500;  
 }
 
 
@@ -193,6 +192,7 @@ span{
     gap: 18px;
     margin: 0;
     padding: 0;
+    text-align: center;
     justify-content: space-evenly;
 }
 
@@ -200,19 +200,152 @@ span{
     text-decoration: none;
     color: #333;
     font-size: 12px;
-    /* text-transform: capitalize; */
+    text-transform: capitalize;
 }
 
 .pannel3_2 ul li a:hover {
     color: #0073e6;
 }
 
-.background-image {
+.head-image {
     background-image: url("hero_fresh.png");
-    background-size: cover;
-    height: 100px;
-    width: 100%;
-    padding: 0px 0px 0px 4px;
+    /* background-size: cover; */
+    height: 90px;
+    width: 88%; 
+    margin: 20px;
+    position: relative;
+    left: 10px;   /* Move Right */
     
+    top: 20px;    /* Move Down */
+    bottom: 50px;
 }
 
+.container_1{
+    background-color:#eaeded ;
+    height: 10;
+    width: 100%;
+    margin: 4px 4px 4px 4px;
+}
+
+
+.container{
+    height: 4000px;
+    background-color: #eaeded;
+    margin-left: 25px;   /* Move Right */
+    margin-right: 25px;  /* Move Left */
+    margin-top: 30px;
+}
+
+.backimg{
+    background-image:url(background_fresh.png);
+    height: 250px;
+    background-size: cover;
+    margin: 20px;
+    /* position: relative; */
+    margin-left: 25px;   /* Move Right */
+    margin-right: 30px;  /* Move Left */
+    margin-top: 30px;    /* Move Down */
+    margin-bottom: 30px;
+}
+
+.case-back{
+    background-image: url(case_back.png);
+    height: 130px;
+    width: 100%;
+    background-size: cover;
+    /* position: relative; */
+    display: flex;
+    margin-left: 0px;
+    margin-right: 0px;
+    margin-top: 0px;    /* Move Down */
+    bottom: 10px;
+    /* border-top-right-radius: 4%;
+    border-bottom-right-radius: 5%; */
+}
+
+.store{
+    height: 2061px;
+    color: #0f1111;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin-left: 27px;
+    margin-right: 27px;
+    margin-top: px;    /* Move Down */
+    bottom: 30px;
+}
+
+.text{
+    margin-top: 15px;
+    font-size:xx-large;
+    font-weight: 900;
+    font-family 
+}
+
+
+.box{ 
+    height:250px;
+    /* width: 10%; */
+    margin-top:15px;
+    margin-left: 10px;
+    background-size: cover;
+     /* height: 450px; */
+    width: 15%;
+    background-color:white;
+    padding: 20px 0px 15px;
+    margin-top: 15px;
+}
+
+.box-img{
+    height: 250px;
+    background-size:cover;
+    background-repeat: no-repeat;
+    /* align-items: center; */
+    /* margin-left: 10;
+    margin-top: 10; */
+   
+}
+
+.goods{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.shop{
+    background-image: url(fc_shop\ by\ store.png);
+    height: 70px;
+    width: 100%;
+    background-size: cover;
+    border-top-right-radius: 30px;
+    align-items: center;
+    justify-content: space-evenly;
+    position: relative;
+    display: flex;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.shop_box{
+    height: 400px;
+    width: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.box_img{
+    height: 300px;
+    width: 100%;
+    /* background-size:cover; */
+    background-repeat: no-repeat;
+    align-items: center;
+    margin-left: 10%;
+    margin-top: 30px;
+}
+
+.box_next{
+   display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+}
