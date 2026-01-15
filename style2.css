@@ -4,14 +4,16 @@
     box-sizing: border-box; /* ✅ fixed */
     font-family: Arial;
     background-color:  #222f3d;
+    
 }
 
 .navbar{
-    height: 72px;
+    height: 102px;
     background-color: #222f3d;
     display: flex;
     align-items: center;
-    padding-left: 15px;      
+    padding-left: 15px; 
+        
     
 }
 
@@ -25,7 +27,7 @@
     background-image: url("mx.png");
     background-size: contain;
     background-repeat: no-repeat;
-    height: 60px;
+    height: 55px;
     width: 300px;            /* ✅ fixed size */
 }
 
@@ -39,7 +41,7 @@
 
 .pannel{
     display: flex;
-    align-items: center;
+    /* align-items: center; */
 }
 
 .pannel-ops ul{
@@ -63,10 +65,12 @@
 .a_amazon{
     color: orange;
     font-size: larger;
+    align-items: center;
 }
 
 .gear{
     font-size: large;
+    align-items: center;
 }
 
 .hero{
@@ -74,48 +78,93 @@
     width: 100%;
     background-color: blueviolet;
     background-image: url("mx1.png");
+    /* position: fixed; */
     background-repeat: no-repeat;
 }
 
-.hero_next{
-    height: 2000px;
-    width: 100%;
-}
+/* for the continue watching */
 
-.continue_watching{
-    height: 250px;
-    width: 100%;
-    color: white;
-}
-
-
-.continue_watching{
-    height: 250px;
-    width: 100%;
-    color: white;
+div{
     display: flex;
-    flex-wrap: wrap;
-    justify-content: space-evenly;
-    background-color: #e2e7e6;
-}
-
-
-.box{
-    /* border: 2px solid black; */
-    height: 450px;
-    width: 23%;
-    background-color: white;
-    padding: 20px 0px 15px;
-    margin-top: 25px;
-}
-
-.box-img{
-    height: 300px;
-    width: 100%;
-    /* background-size:cover; */
-    background-repeat: no-repeat;
+    justify-content: center;
     align-items: center;
-    margin-left: 10%;
-    margin-top: 30px;
-   
+    flex-wrap: nowrap;
+    padding-top: 20px;
+}
+
+div img{
+    width: 275px;
+    height: 150px;
+    border: 2px solid grey;
+    border-radius: 13px;
+    box-shadow: 4px 7px 7px 0px;
+    cursor: pointer;
+    transition: 400ms;
+    margin-inline: 5px;
+}
+
+div img:hover{
+    filter: grayscale(1);
+    transform: scale(1.45);
+}
+
+.s{
+    padding-top: 20px;
+    margin-left: 6%;
+    color: white;
+}
+
+.Movies{
+    padding-left: 5%;
+}
+
+.question{
+    height: 450px;
+    width: 88%;
+    background-color: rgba(0, 0, 0, 0.527);
+    margin-top: 60px;
+    margin-left: 6%;
+}
+
+
+/* fotter */
+.footpannel_1{
+    background-color:  rgba(0, 0, 0, 0.527);
+    color: white;
+    /* height: 110px; */
+    display: flex;
+    justify-content: space-evenly;
+    gap: 2%;
+    
+}
+
+ul p{
+    margin-top: 25px;
+    font-weight: 700;
+}
+
+ul a {
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+   color: #dddddd;
+}
+
+/* fot the line  */
+
+.footpannel_1 {
+  position: relative;
+  padding-left: 15px;
+  margin-bottom: 20px;
+}
+
+.footpannel_1::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 4px; 
+  height: 100%;
+  background: #00A8FF; /* blue line */
+  border-radius: 5px;
 }
