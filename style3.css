@@ -252,18 +252,29 @@ button{
 }
 
 #star{
-    background-image: url("sell_star.png");
-    height: 100px;
-    width: 100px;
-    background-size: cover;
-    margin-left: 33%;
-    margin-top: -5%;
+  background-image: url("sell_star.png");
+  height: 100px;
+  width: 100px;
+  background-size: cover;
+  margin-left: 30%;
+  margin-top: -5%;
+  background-color: red;
+  animation-name: colorAnimate;
+  animation-duration: 0.25s;
+  animation-delay: 1s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in-out;
 }
-/* 
-#new{
-    padding-left: 35%;
-   top: -50%;
-} */
+
+@keyframes colorAnimate {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+
+
+
 
 .box{
     display: flex;
