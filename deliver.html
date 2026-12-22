@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deliver</title>
+    <link rel="stylesheet" href="styledeliver.css">
+</head>
+<body>
+    <div class="backdrop">
+        <div class="box" role="dialog" aria-modal="true" aria-labelledby="location">
+            <div class="box2">
+                <p id="location">Choose your location</p>
+                <a href="index.html" id="X" aria-label="Close location modal">&times;</a>
+            </div>
+
+            <p class="location">
+                Select a delivery location to see product availability and<br>
+                delivery options
+            </p>
+
+            <a href="login.html" class="signin-link">
+                <button type="button" class="signin-btn">Sign in to see your addresses</button>
+            </a>
+
+            <div class="divider">
+                <span class="line"></span>
+                <span class="pincode">or enter an Indian pincode</span>
+                <span class="line"></span>
+            </div>
+
+            <form class="row" onsubmit="event.preventDefault();">
+                <input
+                    type="text"
+                    inputmode="numeric"
+                    maxlength="6"
+                    placeholder="Enter your 6-digit pincode"
+                    class="gmail"
+                    aria-label="Enter your 6-digit pincode"
+                >
+                <button type="submit" class="apply">Apply</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

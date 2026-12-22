@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon.in - Returns &amp; Orders</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style_return.css">
+</head>
+<body>
+    <div class="page">
+        <header class="logo-wrap">
+            <a href="index.html" class="logo" aria-label="Amazon.in Home">
+                <img src="login.png" alt="Amazon">
+                <span id="in">.in</span>
+            </a>
+        </header>
+
+        <main class="login">
+            <h1 class="signin">Sign in or create account</h1>
+
+            <form onsubmit="event.preventDefault();">
+                <label for="emailInput" id="entry">Enter mobile number or email</label>
+                <input
+                    id="emailInput"
+                    type="text"
+                    placeholder="bishwajitjha252@gmail.com"
+                    class="gmail"
+                    required
+                >
+                <button type="submit">Continue</button>
+            </form>
+
+            <p class="agree">
+                By continuing, you agree to Amazon's
+                <a href="#" class="conditions-link">Conditions of Use</a>
+                and
+                <a href="#" class="conditions-link">Privacy Notice.</a>
+            </p>
+
+            <details class="help-box">
+                <summary class="help-select">Need help?</summary>
+                <div class="help-links">
+                    <a href="#">Forgot Password</a>
+                    <a href="#">Other issues with Sign-In</a>
+                </div>
+            </details>
+        </main>
+
+        <div class="new-account-wrap">
+            <div class="divider">
+                <span class="divider-line"></span>
+                <span id="para_line">New to Amazon?</span>
+                <span class="divider-line"></span>
+            </div>
+
+            <a href="login.html" id="box">Create your Amazon account</a>
+        </div>
+    </div>
+
+    <hr class="horizontal_line">
+
+    <footer class="login-footer">
+        <div class="footer-links">
+            <a href="#" id="use">Conditions of Use</a>
+            <a href="#" id="notice">Privacy Notice</a>
+            <a href="#" id="help">Help</a>
+        </div>
+        <p id="copyright">&copy; 1996&ndash;2026, Amazon.com, Inc. or its affiliates</p>
+    </footer>
+</body>
+</html>

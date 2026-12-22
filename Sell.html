@@ -3,19 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amazon</title>
+    <title>Amazon.in - Sell</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="style3.css">
 </head>
 <body>
     <header>
         <div class="navbar">
-            <div class="nav-logo  border">
-                <div class="logo"></div>
+            <div class="nav-logo border">
+                <a href="index.html"><div class="logo"></div></a>
             </div>
 
-            <div class="nav-address  border">
-                <p class="add-first">Deliver to</p>
+            <div class="nav-address border">
+                <a href="deliver.html" target="_self"><p class="add-first">Deliver to mr.Bishwajit jha</p></a>
                 <div class="add-icon">
                     <i class="fa-solid fa-location-dot"></i>
                     <p class="add-sec">India</p>
@@ -23,7 +23,7 @@
             </div>
 
             <div class="nav-search">
-                <select  class="search-select">
+                <select class="search-select">
                     <option>All</option>
                 </select>
                 <input placeholder="Search Amazon" class="search-input">
@@ -31,321 +31,310 @@
                     <i class="fa-solid fa-magnifying-glass"></i>
                 </div>
             </div>
-            <div class="nav-singin  border">
-                <p><span>Hello, sign in</span></p>
-                <p class="nav-second">Account & list</p>
+
+            <div class="nav-singin border">
+                <a href="login.html" target="_self"><p id="hello">Hello, sign in</p></a>
+            </div>
+
+            <div class="nav-singin nav-account border">
+                <p class="nav-second">Account &amp; list</p>
             </div>
 
             <div class="nav-return border">
-                <p><span>Returns</span></p>
-                <p class="nav-second">& orders</p>
+                <a href="return.html" target="_self"><p id="hello">Returns</p></a>
+                <a href="return.html" target="_self"><p id="hello">&amp; orders</p></a>
             </div>
-            <div class="nav-cart  border" >
+
+            <div class="nav-cart border">
                 <i class="fa-solid fa-cart-shopping"></i>
-                Cart
+                <span>Cart</span>
             </div>
         </div>
 
-
-<!-- About secont  part -->
-<div class="pannel">
+        <!-- Secondary Panel -->
+        <div class="pannel">
             <div class="pannel-all">
                 <i class="fa-solid fa-bars"></i>
                 All
             </div>
-    <div class="pannel-ops">
-      <ul class="section ">
-        <li class="border"><a href="index.html">amazon.in</a></li>
-        <li class="border"><a href="Fresh">Fresh</a></li>
-        <li class="border"><a href="MX Player.html">MX Player</a></li>
-        <li class="border"><a href="Sell.html">Sell</a></li>
-        <li class="border"><a href="Bestseller.html">Bestseller</a></li>
-        <li class="border"><a href="Mobiles.html">Mobiles</a></li>
-        <li class="border"><a href="Today's Deals.html">Today's Deals</a></li>
-        <li class="border"><a href="New Releases.html">New Releases</a></li>
-        <li class="border"><a href="Customer service.html">Customer service</a></li>
-        <li class="border"><a href="Electronics.html">Electronics</a></li>
-        <li class="border"><a href="Prime.html">Prime</a></li>
-        <li class="border"><a href="Home & Kitchen.html">Home & Kitchen</a></li>
-        <li class="border"><a href="Fashion.html">Fashion</a></li>
-        <li class="border"><a href="Amazon pay.html">Amazon pay</a></li>
-        <li class="border"><a href="Books.html">Books</a></li>
-     </ul>
-    </div>
+            <div class="pannel-ops">
+                <ul class="section">
+                    <li class="border"><a href="index.html">amazon.in</a></li>
+                    <li class="border"><a href="fresh.html">Fresh</a></li>
+                    <li class="border"><a href="MX Player.html">MX Player</a></li>
+                    <li class="border"><a href="Sell.html">Sell</a></li>
+                    <li class="border"><a href="Bestseller.html">Bestseller</a></li>
+                    <li class="border"><a href="Mobiles.html">Mobiles</a></li>
+                    <li class="border"><a href="Today's Deals.html">Today's Deals</a></li>
+                    <li class="border"><a href="New Releases.html">New Releases</a></li>
+                    <li class="border"><a href="Customer service.html">Customer service</a></li>
+                    <li class="border"><a href="Prime.html">Prime</a></li>
+                    <li class="border"><a href="Amazon pay.html">Amazon pay</a></li>
+                </ul>
+            </div>
             <div class="pannel-deals">
-                Shop deal in Electronics 
+                Shop deal in Electronics
             </div>
         </div>
     </header>
 
-
     <div class="fixed-nav">
-        <div class="img"><img src="sell-amazon.png" alt=""> </div>
-        <button>Start Selling</button>
-        
+        <div class="img"><img src="sell-amazon.png" alt="Sell on Amazon"></div>
+        <button type="button" class="cta-btn">Start Selling</button>
     </div>
 
-    <div class="sell">
-        <div class="sell_text">
-            <p>From home-grown to <br>well-known <strong id="color"> with</strong>
-            </p>
-                <p id="color">
-                Amazon.in
-                </p>
-                <div class="sell_text2">
-                    <P>Connect with millions of customers from 18,000+ pincodes</P>
+    <main>
+        <section class="sell">
+            <div class="sell-content">
+                <div class="sell_text">
+                    <p>From home-grown to <br>well-known <strong id="color">with</strong></p>
+                    <p id="color">Amazon.in</p>
+                    <div class="sell_text2">
+                        <p>Connect with millions of customers from 18,000+ pincodes</p>
+                    </div>
+                    <div class="click">
+                        <button type="button" class="click-btn">Start Selling</button>
+                    </div>
                 </div>
+                <div class="hero"></div>
+            </div>
+        </section>
 
-                <div class="click">
-                    <button class="click">Start Selling</button>
-                </div>
-              <div class="hero"></div>
-
-        </div>
-
-        <!-- third part -->
-
-        <div class="third">
-            <h1 id="s"><strong>Fee drop highlights</strong></h1>
-            <div id="star"><strong id="new">NEW</strong></div>
+        <!-- Third Part -->
+        <section class="third">
+            <div class="fee-header">
+                <h1 id="s"><strong>Fee drop highlights</strong></h1>
+                <div id="star"><strong id="new">NEW</strong></div>
+            </div>
 
             <div class="box">
-                
                 <div class="box1">
                     <h1 class="box3"><strong>0%</strong></h1>
-                    <h4 class="box2">Referral fees on products under
-                    <p>₹300</p>
-                    </h4>
-
+                    <h4 class="box2">Referral fees on products under <p>&#8377;300</p></h4>
                 </div>
-
 
                 <div class="box1">
-                    <h1 class="box3"><strong>₹65</strong></h1>
-                    <h4 class="box2">National shipping rates now,
-                    <p>from ₹77</p>
-                    </h4>
-
+                    <h1 class="box3"><strong>&#8377;65</strong></h1>
+                    <h4 class="box2">National shipping rates now, <p>from &#8377;77</p></h4>
                 </div>
-
 
                 <div class="box1">
-                    <h1 class="box3"><strong>up to 90%</h1></strong>
-                    <h4 class="box2">Savings in selling fees on the
-                    <p>sale of second unit</p>
-                    </h4>
-
+                    <h1 class="box3"><strong>up to 90%</strong></h1>
+                    <h4 class="box2">Savings in selling fees on the <p>sale of second unit</p></h4>
                 </div>
-
             </div>
-             
+        </section>
 
-        </div>
+        <!-- Fourth Part: Category Level Impact -->
+        <section class="category-section">
+            <h1 class="section-heading"><strong>Category level impact</strong></h1>
 
-        <div > 
-            <h1 class="box"><strong>Category level impact</strong></h1>
             <div class="four">
-            <div class="box4">
-                <h2 class="forsize"><strong>Apparel</strong></h2>
-                <p class="forsize1">See <strong>up to 16.5%</strong> <br><strong>reduction in referral</strong> <br> fee for products <= <br>Rs.300.</p>
-                 <div class="sell_pic"></div>
-                 <h4 class="plu">Click here <div class="plus"><i class="fa-solid fa-plus"></i></div></h4> 
-                 <div>
-                    <hr class="thin-line">
-
-                 </div>
-                 
-             </div>
-
-
-             <div class="box4">
-                <h2 class="forsize"><strong>Home</strong></h2>
-                     <P class="forsize1">See <strong>up to 15.5% </strong><br><strong>reduction in referral fee</strong> <br>for products <= Rs.300.</P>
-                <div class="pic2">
-                    <img src="sell2.png">
+                <div class="box4">
+                    <div class="box4-inner">
+                        <div class="box4-text">
+                            <h2 class="forsize"><strong>Apparel</strong></h2>
+                            <p class="forsize1">See <strong>up to 16.5%</strong> <br><strong>reduction in referral</strong> <br>fee for products &lt;= <br>Rs.300.</p>
+                        </div>
+                        <div class="sell_pic"></div>
+                    </div>
+                    <div class="box4-footer">
+                        <h4 class="plu">Click here <span class="plus"><i class="fa-solid fa-plus"></i></span></h4>
+                        <hr class="thin-line">
+                    </div>
                 </div>
-                 <h4 class="plu">Click here <div class="plus"><i class="fa-solid fa-plus"></i></div></h4> 
-                 <div>
-                    <hr class="thin-line">
 
-                 </div>
-                 
-             </div>
-             </div>
-             </div> 
-
-            
-            <div class="four">
-            <div class="box4">
-                <h2 class="forsize"><strong>Shoes</strong></h2>
-                <P class="forsize1">See <strong>up to 15%</strong> <br><strong>reduction in referral</strong> <br> fee for products <= <br>Rs.300.</P>
-                <div class="pic3">
-                    <img src="sell3.png">
+                <div class="box4">
+                    <div class="box4-inner">
+                        <div class="box4-text">
+                            <h2 class="forsize"><strong>Home</strong></h2>
+                            <p class="forsize1">See <strong>up to 15.5%</strong> <br><strong>reduction in referral fee</strong> <br>for products &lt;= Rs.300.</p>
+                        </div>
+                        <div class="pic2"><img src="sell2.png" alt="Home"></div>
+                    </div>
+                    <div class="box4-footer">
+                        <h4 class="plu">Click here <span class="plus"><i class="fa-solid fa-plus"></i></span></h4>
+                        <hr class="thin-line">
+                    </div>
                 </div>
-                <h4 class="plu">Click here <div class="plus"><i class="fa-solid fa-plus"></i></div></h4> 
-                 <div>
-                    <hr class="thin-line">
-
-                 </div>
-                 
             </div>
 
-
-             <div class="box4">
-                <h2 class="forsize"><strong>Jewelry</strong></h2>
-                <P class="forsize1">See <strong>up to 17.5% </strong><br><strong>reduction in referral fee</strong> <br> for products <= Rs.300.</P>
-                <div class="pic2">
-                    <img src="sell4.png">
+            <div class="four">
+                <div class="box4">
+                    <div class="box4-inner">
+                        <div class="box4-text">
+                            <h2 class="forsize"><strong>Shoes</strong></h2>
+                            <p class="forsize1">See <strong>up to 15%</strong> <br><strong>reduction in referral</strong> <br>fee for products &lt;= <br>Rs.300.</p>
+                        </div>
+                        <div class="pic3"><img src="sell3.png" alt="Shoes"></div>
+                    </div>
+                    <div class="box4-footer">
+                        <h4 class="plu">Click here <span class="plus"><i class="fa-solid fa-plus"></i></span></h4>
+                        <hr class="thin-line">
+                    </div>
                 </div>
-                <h4 class="plu">Click here <div class="plus"><i class="fa-solid fa-plus"></i></div></h4> 
-                 <div>
-                    <hr class="thin-line">
-                 </div>
-             </div>
-             </div>
 
+                <div class="box4">
+                    <div class="box4-inner">
+                        <div class="box4-text">
+                            <h2 class="forsize"><strong>Jewelry</strong></h2>
+                            <p class="forsize1">See <strong>up to 17.5%</strong> <br><strong>reduction in referral fee</strong> <br>for products &lt;= Rs.300.</p>
+                        </div>
+                        <div class="pic2"><img src="sell4.png" alt="Jewelry"></div>
+                    </div>
+                    <div class="box4-footer">
+                        <h4 class="plu">Click here <span class="plus"><i class="fa-solid fa-plus"></i></span></h4>
+                        <hr class="thin-line">
+                    </div>
+                </div>
+            </div>
 
-             <div class="container">
+            <div class="container">
                 <div class="Button">
-                <button>Know more about free drop here</button>
-             </div>
-             </div>
+                    <button type="button">Know more about fee drop here</button>
+                </div>
+            </div>
+        </section>
 
-
-
-             <div class="bazar">
-                <img src="sell_bazar.png">
+        <!-- Bazaar Banner -->
+        <section class="bazar">
+            <div class="bazar-content">
                 <div class="container">
-                    <img src="loudspeake.png">
+                    <img src="loudspeake.png" alt="Announcement">
                 </div>
-                    <div class="anunce">
-                        <P class="paraanunce">Sellers can now get further benefits on multi-unit purchases, enjoying up to 90%+ savings in fees on additional units sold. By creating promotions like "Buy 2, Get 10% Off", sellers can maximize their savings under the new fee structure.</P>
-                        <div class="create">
+                <div class="anunce">
+                    <p class="paraanunce">Sellers can now get further benefits on multi-unit purchases, enjoying up to 90%+ savings in fees on additional units sold. By creating promotions like "Buy 2, Get 10% Off", sellers can maximize their savings under the new fee structure.</p>
+                    <div class="create">
                         <h4>create promotion here <i class="fa-solid fa-arrow-right"></i></h4>
-                        <div class="amzon_bazar">
-                            <img src="bazar.png">
-                            <P class="paraamzon_bazar">Sellers on Amazon Bazaar will continue to enjoy zero referral fees on numerous products across a wide spectrum of categories, and can now benefit from reduction of up to ₹18 in weight handling fees!</P>
-                            <div class="other_benifit">
-                                <h4>other benifits <div class="PLUS"><i class="fa-solid fa-plus"></i></div></h4>
-                            </div>
-                            <div class="mid-line"> </div>
-                        </div>
                     </div>
+                    <div class="amzon_bazar">
+                        <img src="bazar.png" alt="Amazon Bazaar">
+                        <p class="paraamzon_bazar">Sellers on Amazon Bazaar will continue to enjoy zero referral fees on numerous products across a wide spectrum of categories, and can now benefit from reduction of up to &#8377;18 in weight handling fees!</p>
+                        <div class="other_benifit">
+                            <h4>other benefits <span class="PLUS"><i class="fa-solid fa-plus"></i></span></h4>
+                        </div>
+                        <hr class="mid-line">
+                    </div>
+                </div>
+            </div>
+            <img class="bazar-side-img" src="sell_bazar.png" alt="Amazon Bazaar">
+        </section>
+
+        <!-- Five: How to Sell -->
+        <section class="five">
+            <div class="letter">
+                <h2>How to sell on Amazon.in?</h2>
+            </div>
+
+            <div class="account">
+                <div class="resistor">
+                    <img src="step_pic.png" alt="Step 1">
+                    <div class="step-text">
+                        <h3 class="GST"><strong>STEP 1: Register your account</strong></h3>
+                        <p class="paraGST">Register on Amazon with GST/PAN details and an active bank account</p>
                     </div>
                 </div>
 
-
-
-                <div class="five">
-                    <div class="letter">
-                        <h2>How to sell on Amazon.in?</h2>
+                <div class="resistor">
+                    <img src="step_pic2.png" alt="Step 2">
+                    <div class="step-text">
+                        <h3 class="GST"><strong>STEP 2: Choose storage &amp; shipping</strong></h3>
+                        <p class="paraGST">Choose storage, packaging, and delivery options</p>
                     </div>
+                </div>
+            </div>
 
-                    <div class="account">
-                        <div class="resistor">
-                            <img src="step_pic.png">
-                            <h3 class="GST"><strong>STEP 1: Register your account</strong></h2>
-                                <p class="paraGST">Register on Amazon with GST/PAN details and an active bank account</p>
-                        </div>
-
-
-                        <div class="resistor">
-                            <img src="step_pic2.png">
-                            <h3 class="GST"><strong>STEP 2: Choose storage & shipping</strong></h2>
-                                <p class="paraGST">Choose storage, packaging, and delivery options</p>
-                        </div>
-
-                    </div>
-
-
-                    <div class="account">
-                        <div class="resistor">
-                            <img src="step_pic3.png">
-                            <h3 class="GST"><strong>STEP 3: Register your account</strong></h2>
-                                <p class="paraGST">Register on Amazon with GST/PAN details and an active bank account</p>
-                        </div>
-
-
-                        <div class="resistor">
-                            <img src="step_pic4.png">
-                            <h3 class="GST"><strong>STEP 4: Choose storage & shipping</strong></h2>
-                                <p class="paraGST">Choose storage, packaging, and delivery options</p>
-                        </div>
+            <div class="account">
+                <div class="resistor">
+                    <img src="step_pic3.png" alt="Step 3">
+                    <div class="step-text">
+                        <h3 class="GST"><strong>STEP 3: List your products</strong></h3>
+                        <p class="paraGST">Add product listings, pricing, and images to go live</p>
                     </div>
                 </div>
 
-
-                <div class="six">
-                    <div class="why_amazon">
-                        <div class="letter">
-                            <h2>Why become a seller on Amazon.in?</h2>
-                        </div>
-
-                        <div class="Box">
-                            <div class="Box_1">
-                                <h2 class="Box_2"><strong>Crores of customers</strong></h2>
-                                <div class="blue-line"></div>
-                                <p class="parabox">Reach crores of customers on<br> Amazon.in, India's most visited shopping<br> destination.</p>
-
-                            </div>
-
-
-                            <div class="Box_1">
-                                 <h2 class="Box_2" ><strong>26,800 crorepati sellers</strong></h2>
-                                 <div class="blue-line"></div>
-                                  <p class="parabox">95,500 lakhpati sellers in 2023 alone. <br> You could be next.</p>
-                                
-                            </div>
-
-
-                            <div class="Box_1">
-                                 <h2 class="Box_2"><strong>Unbeatable Reach</strong></h2>
-                                 <div class="blue-line"></div>
-                                 <p class="parabox">Deliver to 100% of India's serviceable<br>pincodes, through Easy Ship &<br>Fulfillment by Amazon.</p>
-                                
-                            </div>
-                        </div>
-
-                        </div>
-                        <div class="Click_"><h3 class="Clk">Start Selling</h3></div>
-
-                        <div class="seven">
-                            <h1 class="seven_1">Here's what Amazon.in sellers are saying:</h1>
-
-                        </div>
-
-                        <div class="circle-video">
-                       <iframe width="" height="" src="https://www.youtube.com/embed/J8M_BS9x1ds?si=-2g2mAQUityLzwxC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> 
+                <div class="resistor">
+                    <img src="step_pic4.png" alt="Step 4">
+                    <div class="step-text">
+                        <h3 class="GST"><strong>STEP 4: Start receiving orders</strong></h3>
+                        <p class="paraGST">Deliver orders nationwide and receive payments directly</p>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Six: Why Become a Seller & Testimonials -->
+        <section class="six">
+            <div class="why_amazon">
+                <div class="letter">
+                    <h2>Why become a seller on Amazon.in?</h2>
+                </div>
+
+                <div class="Box">
+                    <div class="Box_1">
+                        <h2 class="Box_2"><strong>Crores of customers</strong></h2>
+                        <div class="blue-line"></div>
+                        <p class="parabox">Reach crores of customers on<br>Amazon.in, India's most visited shopping<br>destination.</p>
+                    </div>
+
+                    <div class="Box_1">
+                        <h2 class="Box_2"><strong>26,800 crorepati sellers</strong></h2>
+                        <div class="blue-line"></div>
+                        <p class="parabox">95,500 lakhpati sellers in 2023 alone.<br>You could be next.</p>
+                    </div>
+
+                    <div class="Box_1">
+                        <h2 class="Box_2"><strong>Unbeatable Reach</strong></h2>
+                        <div class="blue-line"></div>
+                        <p class="parabox">Deliver to 100% of India's serviceable<br>pincodes, through Easy Ship &amp;<br>Fulfillment by Amazon.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="Click_"><h3 class="Clk">Start Selling</h3></div>
+
+            <div class="seven">
+                <h1 class="seven_1">Here's what Amazon.in sellers are saying:</h1>
+            </div>
+
+            <!-- Story 1 -->
+            <div class="story-row">
+                <div class="circle-video">
+                    <iframe src="https://www.youtube.com/embed/J8M_BS9x1ds?si=-2g2mAQUityLzwxC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="story-content">
                     <h3 class="crack">CRACK OF DAWN CRAFTS</h3>
-                        <div class="comma_left">
-                            <i class="fa-solid fa-quote-left"></i>
-                        </div>
-
-                    <h1 class="para_crack" >From five members to fifteen, a little trust<br> can go a long way.</h1>
-                        <h2 class="girl"><strong>Sunehra Koshi</strong></h2>
-                            <P class="girl_para">Founder, Crack of Dawn Crafts</P>
-                               
-                            <!-- man__vedio -->
-                            <div class="man_vedio">
-                                <iframe width="" height="" src="https://www.youtube.com/embed/HuPTx_23wM0?si=maYjkQdYmSEirr8n" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                                 
-                            </div>
-                            <h3 class="food">GOODNESS PET FOOD</h3>
-                            <div class="comma_right">
-                            <i class="fa-solid fa-quote-left"></i>
-                        </div>
-                        <h1 class="para_food">We went from sales of 10,000 rupees to 5 lakh <br>in just two and a half years.</h1>
-                         <h2 class="man"><strong>Dheepakh Rajaram</strong></h2>
-                         <p class="man_para">Founder, Goodness Pet Food</p>
-                         <div class="last">
-                    <img src="sell_lastpic.png">
+                    <div class="comma_left"><i class="fa-solid fa-quote-left"></i></div>
+                    <h1 class="para_crack">From five members to fifteen, a little trust<br>can go a long way.</h1>
+                    <h2 class="girl"><strong>Sunehra Koshi</strong></h2>
+                    <p class="girl_para">Founder, Crack of Dawn Crafts</p>
                 </div>
-                 <footer>
-        <div class="foot-pannel1">
+            </div>
+
+            <!-- Story 2 -->
+            <div class="story-row story-row-reverse">
+                <div class="man_vedio">
+                    <iframe src="https://www.youtube.com/embed/HuPTx_23wM0?si=maYjkQdYmSEirr8n" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="story-content">
+                    <h3 class="food">GOODNESS PET FOOD</h3>
+                    <div class="comma_right"><i class="fa-solid fa-quote-left"></i></div>
+                    <h1 class="para_food">We went from sales of 10,000 rupees to 5 lakh<br>in just two and a half years.</h1>
+                    <h2 class="man"><strong>Dheepakh Rajaram</strong></h2>
+                    <p class="man_para">Founder, Goodness Pet Food</p>
+                </div>
+            </div>
+
+            <div class="last">
+                <img src="sell_lastpic.png" alt="Start selling banner">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="foot-pannel1" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
             Back to Top
         </div>
-
 
         <div class="foot-pannel2">
             <ul>
@@ -354,20 +343,16 @@
                 <a>Careers</a>
                 <a>Press Releases</a>
                 <a>Amazon Science</a>
-               
             </ul>
 
-
-             <ul>
+            <ul>
                 <p>Connect with Us</p>
                 <a>Facebook</a>
                 <a>Twitter</a>
                 <a>Instagram</a>
-               
             </ul>
 
-
-             <ul>
+            <ul>
                 <p>Make Money with Us</p>
                 <a>Sell on Amazon</a>
                 <a>Sell under Amazon Accelerator</a>
@@ -380,124 +365,54 @@
                 <a>Amazon Pay on Merchants</a>
             </ul>
 
-
-             <ul>
+            <ul>
                 <p>Let Us Help You</p>
                 <a>Your Account</a>
                 <a>Returns Centre</a>
                 <a>Recalls and Product Safety Alerts</a>
                 <a>100% Purchase Protection</a>
                 <a>Amazon App Download</a>
-                <a>Help</a>   
+                <a>Help</a>
             </ul>
         </div>
-
 
         <div class="foot-pannel3">
-            <div class="logo"></div>
-
-
-            <div >
+            <div class="logo foot-logo"></div>
+            <div class="foot-lang-country">
                 <div class="Border">
-                <p> <i class="fa-solid fa-globe border1"></i> English</p>
-                
+                    <p><i class="fa-solid fa-globe border1"></i> English</p>
+                </div>
+                <div class="Border">
+                    <p>&#127470;&#127475; India</p>
+                </div>
             </div>
-            <div class="Border">
-                <p>🇮🇳 India</p>
-            </div>
-            </div>
-         </div>
-
+        </div>
 
         <div class="foot-pannel5">
-    
-            <ul>
-                <p>AbeBooks</p>
-                <a>Books, art</a>
-                <a>& collectibles</a>
-            </ul>
-
-
-             <ul>
-                <p>Amazon web services</p>
-                <a>Scalable cloud</a>
-                <a>computing services</a>
-            </ul>
-
-
-             <ul>
-                <p>Audible</p>
-                <a>Download</a>
-                <a>Audio Books</a>
-            </ul>
-
-
-             <ul>
-                <p>IMDb</p>
-                <a>Movies, TV</a>
-                <a>& celebrities</a>
-            </ul>
+            <ul><p>AbeBooks</p><a>Books, art</a><a>&amp; collectibles</a></ul>
+            <ul><p>Amazon web services</p><a>Scalable cloud</a><a>computing services</a></ul>
+            <ul><p>Audible</p><a>Download</a><a>Audio Books</a></ul>
+            <ul><p>IMDb</p><a>Movies, TV</a><a>&amp; celebrities</a></ul>
         </div>
-
 
         <div class="foot-pannel5-1">
-            <ul>
-                <p>Shopbop</p>
-                <a>Designer</a>
-                <a>Fashion Brands</a>
-            </ul>
-
-
-            <ul>
-                <p>Amazon Business</p>
-                <a>Everythings for</a>
-                <a>your Business</a>
-            </ul>
-
-
-             <ul>
-                <p>Prime Now</p>
-                <a>2-Hour Delivery</a>
-                <a>onEveryday items</a>
-            </ul>
-
-
-             <ul>
-                <p>Amazon Prime music</p>
-                <a>100 million songs ad-</a>
-                <a>free</a>
-                <a>Over 15 million podcast</a>
-                <a>episodes</a>
-            </ul>
+            <ul><p>Shopbop</p><a>Designer</a><a>Fashion Brands</a></ul>
+            <ul><p>Amazon Business</p><a>Everythings for</a><a>your Business</a></ul>
+            <ul><p>Prime Now</p><a>2-Hour Delivery</a><a>on Everyday items</a></ul>
+            <ul><p>Amazon Prime music</p><a>100 million songs ad-</a><a>free</a><a>Over 15 million podcast</a><a>episodes</a></ul>
         </div>
-         
 
-         
-         <div class="foot-pannel4">
-            <div class="pages"></div>
-                 <a>Conditions of use</a>
-                 <a>privacy Notice</a>
-                 <a>Your Ads privacy choices</a>
-                 <div class="copyright">
-                © 1996-2025, Amazon.com, Inc. or its affiliates
-                <P>created by bishwajitjha252@gmail.com</P>
+        <div class="foot-pannel4">
+            <div class="pages">
+                <a>Conditions of use</a>
+                <a>privacy Notice</a>
+                <a>Your Ads privacy choices</a>
             </div>
-         </div> 
-         <div>
-            
-         </div>  
-        
+            <div class="copyright">
+                &copy; 1996-2025, Amazon.com, Inc. or its affiliates
+                <p>created by bishwajitjha252@gmail.com</p>
+            </div>
+        </div>
     </footer>
-
-
-                    </div>
-                </div>
-
-    </div>
-    
-
-    
-    
-
-    </body>
-    </html>
+</body>
+</html>
